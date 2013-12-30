@@ -39,7 +39,4 @@ BukkitLib has lots of features, notably:
  * VoidChunk
 * Includes Metrics for mcstats.org
 
-
-
-
 Next: [[Getting Started]]
