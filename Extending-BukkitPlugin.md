@@ -3,8 +3,18 @@
 BukkitLib provides some helper methods for plugins. To have these added, simply replace ```extends JavaPlugin``` with ```extends BukkitPlugin``` in your class header.
 
 <dl>
-  <dt>Lower cost</dt>
-  <dd>The new version of this product costs significantly less than the previous one!</dd>
-  <dt>Easier to use</dt>
-  <dd>We've changed the product so that it's much easier to use!</dd>
+  <dt>getVersion()</dt>
+  <dd>String - Returns the version of this plugin.</dd>
+
+  <dt>getAuthors()</dt>
+  <dd>List<String> - Returns the authors of this plugin.</dd>
+  
+  <dt>getAuthor()</dt>
+  <dd>String - Returns the first author of this plugin.</dd>
+  
+  <dt>register(Listener listener)</dt>
+  <dd>boolean - Registers an event-listener. Returns true if the listener registered correctly.</dd>
+  
+  <dt>register(Class<? extends Listener> listener)</dt>
+  <dd>boolean - Registers an event-listener. Returns true if the listener registered correctly. Assumes the listener class takes no parameters.</dd>
 </dl>
