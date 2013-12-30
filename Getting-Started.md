@@ -4,7 +4,6 @@ BukkitLib has to be added to the classpath at compile-time for it to function. T
 
 ```xml
     <target name="-post-jar">
-        <echo level="info" message="---- Bukkit Build Generator, by Jerom van der Sar" />
         <echo level="info" message="---- Finalizing Build" />
         
         <!-- Rename unmapped (no libaries) .jar file -->
@@ -26,7 +25,7 @@ BukkitLib has to be added to the classpath at compile-time for it to function. T
         <!-- Delete README.txt -->
         <delete file="${dist.dir}/README.TXT" />
         
-        <!-- Delete Lib folder -->
+        <!-- Delete /dist/lib folder -->
         <delete dir="${dist.dir}/lib/" />
         
         <echo level="info" message="---- Done" />
