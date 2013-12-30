@@ -1,4 +1,5 @@
 ### Setting up the work-space
+**Note**: At the moment, only NetBeans projects are supported. Support for Eclipse and Maven Projects is on the way.
 BukkitLib has to be added to the classpath at compile-time for it to function. There are several ways to achieve this but the easiest is through the use of **build.xml** in your project directory (assuming you're using NetBeans).
 
 If you haven't already, create a project and name it anything you like. Now browse to the project directory and open the file **build.xml** Scroll all the way to the very last section. And copy-paste this piece of code just above ```</project>```.
@@ -40,4 +41,4 @@ This code snippet does three things:
 Of course, feel free to modify and tweak to your likings.
 
 ### Adding BukkitLib as a dependency
-Firstly, download the latest version of BukkitLib [here](https://github.com/Pravian/BukkitLib/wiki).
+Firstly, download the latest version of BukkitLib [here](https://github.com/Pravian/BukkitLib/wiki). Now, start up NetBeans and open your project.
