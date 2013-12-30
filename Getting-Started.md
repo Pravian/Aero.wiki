@@ -23,7 +23,7 @@ If you haven't already, create a project and name it anything you like. Now brow
 		</manifest>
 	</jar>
 	
-	<!-- Delete README.txt -->
+	<!-- Delete /dist/README.txt -->
 	<delete file="${dist.dir}/README.TXT" />
 	
 	<!-- Delete /dist/lib folder -->
