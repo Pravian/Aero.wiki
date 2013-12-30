@@ -46,4 +46,4 @@ Firstly, download the latest version of BukkitLib [here](https://github.com/Prav
 ### IMPORTANT: Initializing BukkitLib
 Before any other calls to BukkitLib classes and methods, you should first initialize BukkitLib. This is incredibly easy to do but should _always_ be done.
 
-In your main plugin class. Navigate to your ```onEnable()``` method. Anywhere you like, add ```java BukkitLib.init(this)```.
+In your main plugin class. Navigate to your ```onEnable()``` method. Anywhere you like, add ```BukkitLib.init(this)```. This sets BukkitLib up to use and starts the internal metrics.
