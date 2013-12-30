@@ -37,3 +37,7 @@ This code snippet does three things:
 * Cleans up the _/dist_ folder where your plugin archives are located.
 * Adds any dependency starting with _BukkitLib_ to the classpath.
 * Keeps a copy of the unmapped (without any added dependencies) archive  as _/dist/[projectname]-unmapped.jar_
+Of course, feel free to modify and tweak to your likings.
+
+### Adding BukkitLib as a dependency
+Firstly, download the latest version of BukkitLib [here](https://github.com/Pravian/BukkitLib/wiki).
