@@ -32,3 +32,8 @@ If you haven't already, create a project and name it anything you like. Now brow
 	<echo level="info" message="---- Done" />
 </target>
 ```
+
+This code snippet does three things:
+* Cleans up the /dist folder where your plugin archives are located.
+* Adds any dependency starting with _BukkitLib_ to the classpath.
+* Keeps a copy of the unmapped (without any added dependencies) archive  as _/dist/[projectname]-unmapped.jar_
