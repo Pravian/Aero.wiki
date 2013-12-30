@@ -6,5 +6,5 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
 
 * [[Home]]
 * {Documentation}[https://github.com/Pravian/BukkitLib/wiki/About]
-⋅⋅* [[About]]
+⋅⋅* [About] - About
 * Getting Started
