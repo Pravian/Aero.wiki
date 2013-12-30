@@ -48,5 +48,4 @@ Before any other calls to BukkitLib classes and methods, you should first initia
 
 In your main plugin class. Navigate to your ```onEnable()``` method. Anywhere you like, add ```BukkitLib.init(this)```. This sets BukkitLib up to use and starts the internal metrics.
 
-Previous: [[About]]
-Next: [[Extending BukkitPlugin]]
+Previous: [[About]], Next: [[Extending BukkitPlugin]]
