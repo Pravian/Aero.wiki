@@ -10,9 +10,7 @@ Features:
 * Saving and loading [[Serializable Objects]]
 
 
-```java
 
-```
 
 **config.yml** In the default package.
 
