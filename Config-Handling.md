@@ -2,7 +2,7 @@
 
 Config handling is incredibly easy with BukkitLib and is is one of its key features. Nearly everything is automatic and thus this is beneficial in plugin environments.
 
-YAML configs are managed with instances of the class `YamlConfig`. This is a sub-implementation of the `YamlConfiguration` class present in Bukkit itself and therefore features all its methods such as `.getString(path)` and `.getStringList(path)`.
+YAML configs are managed with instances of the class `YamlConfig`. This is a sub-implementation of the `YamlConfiguration` class present in Bukkit itself and therefore features all its methods such as `getString(path)` and `getStringList(path)`.
 
 `YamlConfig` Features:
 * Easy loading and saving
