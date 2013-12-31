@@ -4,19 +4,46 @@
 
 BukkitLib provides some helper methods for plugins. To have these added, simply replace ```extends JavaPlugin``` with ```extends BukkitPlugin``` in your class header.
 
-<dl>
-  <dt>getVersion()</dt>
-  <dd>String - Returns the version of this plugin.</dd>
+In the next tutorials, we'll be working on a simple plugin to demonstrate how easy BukkitLib can be.
 
-  <dt>getAuthors()</dt>
-  <dd>List<String> - Returns the authors of this plugin.</dd>
-  
-  <dt>getAuthor()</dt>
-  <dd>String - Returns the first author of this plugin.</dd>
-  
-  <dt>register(Listener listener)</dt>
-  <dd>boolean - Registers an event-listener. Returns true if the listener registered correctly.</dd>
-  
-  <dt>register(Class<? extends Listener> listener)</dt>
-  <dd>boolean - Registers an event-listener. Returns true if the listener registered correctly. Assumes the listener class takes no parameters.</dd>
-</dl>
+```java
+package net.pravian.bukkitlibtest;
+
+import java.util.logging.Logger;
+import net.pravian.bukkitlib.BukkitLib;
+import net.pravian.bukkitlib.implementation.BukkitPlugin;
+import org.bukkit.command.Command;
+import org.bukkit.command.CommandSender;
+
+public class BukkitLibTest extends BukkitPlugin {
+
+    public BukkitLibTest plugin;
+    public Logger logger;
+
+    @Override
+    public void onLoad() {
+        this.plugin = this;
+        this.logger = plugin.getLogger();
+    }
+
+    @Override
+    public void onEnable() {
+        BukkitLib.init(plugin); // Initialize BukkitLib
+        
+        // plugin.getVersion() is a new method from BukkitPlugin
+        logger.info(plugin.getName() + " v" + plugin.getVersion() + " is enabled"); 
+    }
+
+
+    @Override
+    public void onDisable() {
+        logger.info(plugin.getName() + " is disabled");
+    }
+
+    @Override
+    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
+        // Todo: Command Handling
+        return false;
+    }
+}
+```
