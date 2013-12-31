@@ -12,6 +12,8 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Logging with BukkitLogger]]
  * [[Config Handling]]
  * [[Handling Commands]]
+ * [[Sync and Async Tasks]]
+ * [[Serializable Objects]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
 * [Latest Library Download](http://projects.pravian.net/repo/net/pravian/BukkitLib/)
 * [Latest JavaDoc Download](http://projects.pravian.net/repo/net/pravian/BukkitLib/)
