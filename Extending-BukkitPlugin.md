@@ -47,3 +47,5 @@ public class BukkitLibTest extends BukkitPlugin {
     }
 }
 ```
+
+Next: [[Logging with BukkitLogger]]
