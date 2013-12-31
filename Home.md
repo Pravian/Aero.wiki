@@ -12,6 +12,6 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Handling Config Files]]
  * [[Handling Commands]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
-* Latest Library Download
-* Latest JavaDoc Download
-* BukkitDev Page
+* [Latest Library Download](http://projects.pravian.net/repo/net/pravian/BukkitLib/)
+* [Latest JavaDoc Download](http://projects.pravian.net/repo/net/pravian/BukkitLib/)
+* BukkitDev Page (Not here yet!)
