@@ -48,4 +48,4 @@ public class BukkitLibTest extends BukkitPlugin {
 }
 ```
 
-Next: [[Logging with BukkitLogger]]
+Previous: [[Getting Started]], Next: [[Logging with BukkitLogger]]
