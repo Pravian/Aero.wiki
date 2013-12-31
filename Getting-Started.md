@@ -1,7 +1,61 @@
-### Setting up the work-space
-**Note**: At the moment, only NetBeans projects are supported. Support for Eclipse and Maven Projects is on the way.
+## Setting up the work-space
+BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guids for the two most common setups.
 
-BukkitLib has to be added to the classpath at compile-time for it to function. There are several ways to achieve this but the easiest is through the use of **build.xml** in your project directory.
+### Compiling with Maven (Maven project)
+Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. Add in the dependency for BukkitLib like this.
+
+```xml
+<repositories>
+    ...
+    <repository>
+         <id>pravian-repo</id>
+         <url>http://projects.pravian.net/repo</url>
+    </repository>
+    ...
+</repositories>
+
+<dependencies>
+    ...
+    <dependency>
+        <groupId>net.pravian</groupId>
+        <artifactId>BukkitLib</artifactId>
+        <version>1.1</version>
+        <scope>compile</scope>
+    </dependency>
+    ...    
+</dependencies>
+```
+
+Now that the dependency is set up, we have to ensure BukkitLib gets added to the classpath. The easiest way to achieve this is using the **maven-shade** plugin. Add in the plugin like such.
+
+```xml
+<plugins>
+    ...  
+    <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-shade-plugin</artifactId>
+        <version>1.4</version>
+        <executions>
+            <execution>
+                <phase>package</phase>
+                <goals>
+                    <goal>shade</goal>
+                </goals>
+                <configuration>
+                    <artifactSet>
+                        <includes>
+                            <include>net.pravian:BukkitLib</include>
+                        </includes>
+                    </artifactSet>
+                </configuration>
+            </execution>
+        </executions>
+    </plugin>
+    ...
+</plugins>
+```
+
+### Compiling with Apache ANT (Netbeans project)
 If you haven't already, create a project and name it anything you like. Now browse to the project directory and open the file **build.xml** Scroll all the way to the very last section. And copy-paste this piece of code just above ```</project>```.
 
 ```xml
@@ -40,10 +94,11 @@ This code snippet does three things:
 * Keeps a copy of the unmapped (without any added dependencies) archive  as _/dist/[projectname]-unmapped.jar_
 Of course, feel free to modify and tweak to your likings.
 
-### Adding BukkitLib as a dependency
+#### Adding BukkitLib as a dependency
+
 Firstly, download the latest version of BukkitLib [here](https://github.com/Pravian/BukkitLib/wiki). Now, start up NetBeans and open your project. From the top menu click on **File** and from the submenu, select **Project Properties**. From the properties window which will appear, navigate to **Libraries**. Click on **Add Library**. From here, you can create a new library for BukkitLib. Make sure the name of the library starts with **BukkitLib** (For example: _BukkitLib-1.7.jar_) so that it will be added to the classpath at compile time. It is suggested that you also add the BukkitLib Javadoc to the library under the **Javadoc** tab.
 
-### IMPORTANT: Initializing BukkitLib
+## IMPORTANT: Initializing BukkitLib
 Before any other calls to BukkitLib classes and methods, you should first initialize BukkitLib. This is incredibly easy to do but should _always_ be done.
 
 In your main plugin class. Navigate to your ```onEnable()``` method. Anywhere you like, add ```BukkitLib.init(this)```. This sets BukkitLib up to use and starts the internal metrics.
