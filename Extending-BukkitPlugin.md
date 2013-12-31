@@ -2,7 +2,7 @@
 
 **Note**: Like all BukkitLib implementations, using this is completely optional and up to you.
 
-BukkitLib provides some helper methods for plugins. To have these added, simply replace ```extends JavaPlugin``` with ```extends BukkitPlugin``` in your class header.
+BukkitLib provides some helper methods for plugins. To have these added, simply replace `extends JavaPlugin` with `extends BukkitPlugin` in your class header.
 
 In the next tutorials, we'll be working on a simple plugin to demonstrate how easy BukkitLib can be.
 
