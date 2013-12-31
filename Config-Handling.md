@@ -2,7 +2,7 @@
 
 Config handling is incredibly easy with BukkitLib and is is one of its key features. Nearly everything is automatic and thus this is beneficial in plugin environments.
 
-YAML configs are managed with instances of the class `YamlConfig`. This is a sub-implementation of the `YamlConfiguration` class present in Bukkit itself and therefore features all its methods such as `.getString(path)` and `getStringList(path)`.
+YAML configs are managed with instances of the class `YamlConfig`. This is a sub-implementation of the `YamlConfiguration` class present in Bukkit itself and therefore features all its methods such as `.getString(path)` and `.getStringList(path)`.
 
 `YamlConfig` Features:
 * Easy loading and saving
@@ -41,10 +41,61 @@ public void onEnable() {
 }
 ```
 
+Note that no exceptions are ever thrown in config handling. If an error does occur, the config will always print the stack-trace to the console using a built-in logger.
+
+Building on what we had from last tutorial, here's a recap of what you should be able to recreate right now.
+
+```java
+package net.pravian.bukkitlibtest;
+
+import net.pravian.bukkitlib.BukkitLib;
+import net.pravian.bukkitlib.config.YamlConfig;
+import net.pravian.bukkitlib.implementation.BukkitLogger;
+import net.pravian.bukkitlib.implementation.BukkitPlugin;
+import org.bukkit.command.Command;
+import org.bukkit.command.CommandSender;
+
+public class BukkitLibTest extends BukkitPlugin {
+
+    public BukkitLibTest plugin;
+    public BukkitLogger logger;
+    public YamlConfig config;
+
+    @Override
+    public void onLoad() {
+        this.plugin = this;
+        this.logger = new BukkitLogger(plugin);
+        this.config = new YamlConfig(plugin, "config.yml");
+    }
+
+    @Override
+    public void onEnable() {
+        BukkitLib.init(plugin);
+        
+        config.load();
+        
+        logger.setDebugMode(config.getBoolean("debug"));
+        logger.debug("Debug mode enabled!"); // Smart huh?
+        
+        logger.info(plugin.getName() + " v" + plugin.getVersion() + " is enabled"); 
+    }
 
 
+    @Override
+    public void onDisable() {
+        logger.info(plugin.getName() + " is disabled");
+    }
 
-**config.yml** In the default package.
+    @Override
+    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
+        // Todo: Command Handling
+        return false;
+    }
+}
+```
+
+
+And **config.yml** In the default package.
 
 ```yaml
 #################################
@@ -53,3 +104,5 @@ public void onEnable() {
 
 debug: true
 ```
+
+Previous: [[Logging with BukkitLogger]], Next: [[Handling Commands]]
