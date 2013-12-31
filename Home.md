@@ -9,6 +9,7 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
 * [Tutorial](https://github.com/Pravian/BukkitLib/wiki/Getting-Started)
  * [[Getting Started]]
  * [[Extending BukkitPlugin]]
+ * [[Logging with BukkitLogger]]
  * [[Handling Config Files]]
  * [[Handling Commands]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
