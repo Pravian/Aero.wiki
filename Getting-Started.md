@@ -1,4 +1,4 @@
-## Setting up the work-space
+## Setting up the workspace
 BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guides for the two most common setups.
 
 ### Compiling with Maven (Maven project)
