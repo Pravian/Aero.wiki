@@ -1,5 +1,5 @@
 ## Setting up the work-space
-BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guids for the two most common setups.
+BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guides for the two most common setups.
 
 ### Compiling with Maven (Maven project)
 Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. Add in the dependency for BukkitLib like this.
