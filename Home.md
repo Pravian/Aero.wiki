@@ -18,6 +18,5 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Sync and Async Tasks]]
  * [[Serializable Objects]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
-* [Latest Library Download](https://drone.io/github.com/Pravian/BukkitLib/files)
-* [Latest JavaDoc Download](https://drone.io/github.com/Pravian/BukkitLib/files)
+* [Latest BukkitLib Download](https://drone.io/github.com/Pravian/BukkitLib/files)
 * BukkitDev Page (Not here yet!)
