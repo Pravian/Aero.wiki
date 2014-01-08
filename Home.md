@@ -13,7 +13,7 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Config Handling]]
  * [[Handling Commands]]
    * [[Setting up the CommandHandler]]
-    * [[How commands works]]
+    * [[How commands work]]
      * [[Permissions with PermissionHandler]]
  * [[Sync and Async Tasks]]
  * [[Serializable Objects]]
