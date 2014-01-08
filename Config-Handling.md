@@ -14,9 +14,9 @@ YAML configs are managed with instances of the class `YamlConfig`. This is a sub
 Here's a quick example:
 
 ```java
-Plugin plugin;
-YamlConfig config;
-YamlConfig notchConfig;
+public Plugin plugin;
+public YamlConfig config;
+public YamlConfig notchConfig;
 
 @Override
 public void onEnable() {
