@@ -33,10 +33,13 @@ public void onEnable() {
     // The location is relative to the plugin-specific folder.
     notchConfig = new YamlConfig(plugin, "players/notch.yml", false);
     
-    if (notchConfig.exists()) { // Validates if the config exists
-      notchConfig.load();
-      notchConfig.setInt("level", 9001);
-      notchConfig.save(); // Saves the config
+    if (!notchConfig.exists()) { // Validates if the config exists
+        notchConfig.setInt("level", 9001);
+        notchConfig.save(); // Saves the config
+    } else {
+        notchConfig.load(); // Loads the config
+        notchConfig.setInt("level", notchConfig.getInt("level") + 1);
+        notchConfig.save();
     }
 }
 ```
