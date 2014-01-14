@@ -25,14 +25,14 @@ public class BukkitLibTest extends BukkitPlugin {
     public void onLoad() {
         this.plugin = this;
         
-        this.handler = new BukkitCommandHandler(plugin);
+        this.handler = new BukkitCommandHandler(plugin); // Initialize the command handler
     }
 
     @Override
     public void onEnable() {
         BukkitLib.init(plugin);
         
-        handler.setCommandLocation(Command_test.class.getPackage);
+        handler.setCommandLocation(Command_test.class.getPackage); // Set the location of the commands.
     }
 
     @Override
