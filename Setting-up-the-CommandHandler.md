@@ -1,2 +1,44 @@
 **Note**: Like all BukkitLib implementations, using this is completely optional and up to you.
 
+**Note**: When handling commands with BukkitLib, registering commands in _plugin.yml_ is still required.
+
+Handling commands in plugins isn't usually a developer's favorite task as it is a redundant and lengthy task. Especially in larger projects, organizing commands is a pain. Often, a design solution won't work due to certain requirements it doesn't provide. Most agree that for an optimal solution, commands would have to be spread across several classes, one per class is usually optimal, but the structure and organizing is usually stressful.
+
+BukkitLib provides a full featured suite for handling commands. Over the next tutorials in this section, I'll show you every aspect that comes in to play when handling commands with BukkitLib. Stay tuned for more awesomeness. ;)
+
+With BukkitLib, all commands are loaded as separate classes and instantiated per execution using an instance of _CommandHandler_. _CommandHandler_ has a few handy methods for setting certain options, we'll get to those in a second. After initialization, you have to call a required method `setCommandLocation(Package)`. This sets the location where all commands are stored. The easiest way to get the package is by calling `.class.getPackage()` from a sample command. For this example, we haven't created a command yet but that will come in the following tutorial. It is suggested you make a separate package for this. Here's how it should look.
+
+```javapackage net.pravian.bukkitlibtest.tut;
+
+import net.pravian.bukkitlib.BukkitLib;
+import net.pravian.bukkitlib.command.BukkitCommandHandler;
+import net.pravian.bukkitlib.implementation.BukkitPlugin;
+import org.bukkit.command.Command;
+import org.bukkit.command.CommandSender;
+
+public class BukkitLibTest extends BukkitPlugin {
+
+    public BukkitLibTest plugin;
+    public BukkitCommandHandler handler;
+
+    @Override
+    public void onLoad() {
+        this.plugin = this;
+        
+        this.handler = new BukkitCommandHandler(plugin);
+    }
+
+    @Override
+    public void onEnable() {
+        BukkitLib.init(plugin);
+        
+        handler.setCommandLocation(Command_test.class.getPackage);
+    }
+
+    @Override
+    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
+        // Todo: Command Handling
+        return false;
+    }
+}
+```
