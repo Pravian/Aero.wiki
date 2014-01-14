@@ -37,4 +37,15 @@ public class BukkitLibTest extends BukkitPlugin {
 }
 ```
 
-BukkitLib will automatically attempt to load commands from the package specified. Note that all commands are prefixed with **Command_**. This is configurable, of course. See how below.
+BukkitLib will automatically attempt to load commands from the package specified. Note that all commands are prefixed with **Command_**. This is configurable, however. See below for more details.
+
+After the command handler is set up, you can how easily handle commands like this.
+
+```java
+@Override
+public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
+    return handler.handleCommand(sender, cmd, commandLabel, args);
+}
+```
+
+It really requires nothing more and I'll explain how the rest of the process continues in the next tutorial where I'll be 
