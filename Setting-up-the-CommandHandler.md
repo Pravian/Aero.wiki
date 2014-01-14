@@ -36,3 +36,5 @@ public class BukkitLibTest extends BukkitPlugin {
     }
 }
 ```
+
+BukkitLib will automatically attempt to load commands from the package specified. Note that all commands are prefixed with **Command_**. This is configurable, of course. See how below.
