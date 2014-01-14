@@ -34,11 +34,5 @@ public class BukkitLibTest extends BukkitPlugin {
         
         handler.setCommandLocation(Command_test.class.getPackage); // Set the location of the commands.
     }
-
-    @Override
-    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
-        // Todo: Command Handling
-        return false;
-    }
 }
 ```
