@@ -39,7 +39,7 @@ public class BukkitLibTest extends BukkitPlugin {
 
 BukkitLib will automatically attempt to load commands from the package specified. Note that all commands are prefixed with **Command_**. This is configurable, however. See below for more details.
 
-After the command handler is set up, you can how easily handle commands like this.
+After the command handler is set up, you can now easily handle commands like this.
 
 ```java
 @Override
@@ -48,4 +48,47 @@ public boolean onCommand(CommandSender sender, Command cmd, String commandLabel,
 }
 ```
 
-It really requires nothing more and I'll explain how the rest of the process continues in the next tutorial where I'll be 
+It really requires nothing more and I'll explain how the rest of the process continues in the next tutorial where I'll be covering commands themselves.
+
+There are some other options to tweak command handling. All of them are optional, have a pretty basic default and should run fine 'as is' but they provide lots of flexibility. Most methods are self evident, but if you have any questions, feel free to leave a message or see the javadoc.
+
+```java
+public class BukkitLibTest extends BukkitPlugin {
+
+    public BukkitLibTest plugin;
+    public BukkitLogger logger;
+    public BukkitCommandHandler handler;
+
+    @Override
+    public void onLoad() {
+        this.plugin = this;
+        this.logger = new BukkitLogger(plugin);
+        this.handler = new BukkitCommandHandler(plugin);
+    }
+
+    @Override
+    public void onEnable() {
+        BukkitLib.init(plugin);
+        
+        handler.setCommandLocation(Command_test.class.getPackage());
+        handler.setOnlyGameMessage(ChatColor.RED + "Only players may use this command!");
+        handler.setOnlyConsoleMessage(ChatColor.RED + "This command may only be used from console!");
+        handler.setPermissionMessage(ChatColor.RED + "You don't have permissions for this command!");
+        handler.setPermissionHolder(new PermissionHolder());
+
+        logger.info(plugin.getName() + " v" + plugin.getDescription().getVersion() + " is enabled");
+    }
+
+
+    @Override
+    public void onDisable() {
+        logger.info(plugin.getName() + " is disabled");
+    }
+
+    @Override
+    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
+        return handler.handleCommand(sender, cmd, commandLabel, args);
+    }
+}
+```
+
