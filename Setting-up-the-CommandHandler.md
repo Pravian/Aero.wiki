@@ -53,42 +53,15 @@ It really requires nothing more and I'll explain how the rest of the process con
 There are some other options to tweak command handling. All of them are optional, have a pretty basic default and should run fine 'as is' but they provide lots of flexibility. Most methods are self evident, but if you have any questions, feel free to leave a message or see the javadoc.
 
 ```java
-public class BukkitLibTest extends BukkitPlugin {
+@Override
+public void onEnable() {
+    BukkitLib.init(plugin);
 
-    public BukkitLibTest plugin;
-    public BukkitLogger logger;
-    public BukkitCommandHandler handler;
-
-    @Override
-    public void onLoad() {
-        this.plugin = this;
-        this.logger = new BukkitLogger(plugin);
-        this.handler = new BukkitCommandHandler(plugin);
-    }
-
-    @Override
-    public void onEnable() {
-        BukkitLib.init(plugin);
-        
-        handler.setCommandLocation(Command_test.class.getPackage());
-        handler.setOnlyGameMessage(ChatColor.RED + "Only players may use this command!");
-        handler.setOnlyConsoleMessage(ChatColor.RED + "This command may only be used from console!");
-        handler.setPermissionMessage(ChatColor.RED + "You don't have permissions for this command!");
-        handler.setPermissionHolder(new PermissionHolder());
-
-        logger.info(plugin.getName() + " v" + plugin.getDescription().getVersion() + " is enabled");
-    }
-
-
-    @Override
-    public void onDisable() {
-        logger.info(plugin.getName() + " is disabled");
-    }
-
-    @Override
-    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
-        return handler.handleCommand(sender, cmd, commandLabel, args);
-    }
+    handler.setCommandLocation(Command_test.class.getPackage());
+    handler.setOnlyGameMessage(ChatColor.RED + "Only players may use this command!");
+    handler.setOnlyConsoleMessage(ChatColor.RED + "This command may only be used from console!");
+    handler.setPermissionMessage(ChatColor.RED + "You don't have permissions for this command!");
+    handler.setPermissionHolder(new MyPermissionHolder()); // May hold permissions, more on this in a later tutorial.
 }
 ```
 
