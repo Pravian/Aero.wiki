@@ -19,6 +19,6 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Serializable Objects]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
 * [Latest BukkitLib Download](https://drone.io/github.com/Pravian/BukkitLib/files)
-* Example project: [Soiler - Automatic planting since 1999](https://github.com/Pravian/Soiler)
-* Example project: [ForceTime - Set the time, permanently!](https://github.com/Pravian/ForceTime)
+* Example project: [Soiler](https://github.com/Pravian/Soiler) - Automatic planting since 1999
+* Example project: [ForceTime](https://github.com/Pravian/ForceTime) - Automatic planting since 1999
 * BukkitDev Page (Not here yet!)
