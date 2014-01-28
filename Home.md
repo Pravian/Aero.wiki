@@ -18,7 +18,7 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Sync and Async Tasks]]
  * [[Serializable Objects]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
-* [Latest BukkitLib Download](https://drone.io/github.com/Pravian/BukkitLib/files)
+* [Latest BukkitLib Download](http://projects.pravian.net/BukkitLib/)
 * Example project: [Soiler](https://github.com/Pravian/Soiler) - Automatic planting since 1999
 * Example project: [ForceTime](https://github.com/Pravian/ForceTime) - Automatic planting since 1999
 * BukkitDev Page (Not here yet!)
