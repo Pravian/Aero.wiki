@@ -60,5 +60,60 @@ public void onEnable() {
 }
 ```
 
+Combined with the information in the previous the tutorial, here's a quick example of what you should be able to do now.
+
+```java
+package net.pravian.bukkitlibtest;
+
+import net.pravian.bukkitlib.BukkitLib;
+import net.pravian.bukkitlib.command.BukkitCommandHandler;
+import net.pravian.bukkitlib.config.YamlConfig;
+import net.pravian.bukkitlib.implementation.BukkitLogger;
+import net.pravian.bukkitlib.implementation.BukkitPlugin;
+import net.pravian.bukkitlibtest.command.Command_test;
+import org.bukkit.command.Command;
+import org.bukkit.command.CommandSender;
+
+public class BukkitLibTest extends BukkitPlugin {
+
+    public BukkitLibTest plugin;
+    public BukkitLogger logger;
+    public YamlConfig config;
+    public BukkitCommandHandler handler;
+
+    @Override
+    public void onLoad() {
+        this.plugin = this;
+        this.logger = new BukkitLogger(plugin);
+        this.config = new YamlConfig(plugin, "config.yml");
+        this.handler = new BukkitCommandHandler(plugin);
+    }
+
+    @Override
+    public void onEnable() {
+        BukkitLib.init(plugin);
+
+        config.load();
+
+        logger.setDebugMode(config.getBoolean("debug"));
+        logger.debug("Debug mode enabled!");
+
+        handler.setCommandLocation(Command_test.class.getPackage());
+
+        logger.info(plugin.getName() + " v" + plugin.getVersion() + " is enabled");
+    }
+
+    @Override
+    public void onDisable() {
+        logger.info(plugin.getName() + " is disabled");
+    }
+
+    @Override
+    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
+        return handler.handleCommand(sender, cmd, commandLabel, args);
+    }
+}
+```
+
 
 Previous: [[Config Handling]], Next: [[How commands work]]
