@@ -60,3 +60,5 @@ public void onEnable() {
 }
 ```
 
+
+Previous: [[Config Handling]], Next: [[How commands work]]
