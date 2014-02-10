@@ -45,8 +45,6 @@ public class BukkitLibTest extends BukkitPlugin {
 
 BukkitLib will automatically attempt to load commands from the package specified. Note that all commands are prefixed with **Command_**. This is configurable, however. See below for more details.
 
-It really requires nothing more and I'll explain how the rest of the process continues in the next tutorial where I'll be covering commands themselves.
-
 There are some other options to tweak command handling. All of them are optional, have a pretty basic default and should run fine 'as is' but they provide lots of flexibility. Most methods are self evident, but if you have any questions, feel free to leave a message or see the javadoc.
 
 ```java
