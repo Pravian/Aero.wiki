@@ -6,7 +6,7 @@ Handling commands in plugins isn't usually a developer's favorite task as it is 
 
 BukkitLib provides a full featured suite for handling commands. Over the next tutorials in this section, I'll show you every aspect that comes in to play when handling commands with BukkitLib. Stay tuned for more awesomeness. ;)
 
-With BukkitLib, all commands are loaded as separate classes and instantiated per execution using an instance of _CommandHandler_. _CommandHandler_ has a few handy methods which allow tweaking of certain settings, we'll get to those in a second. After initialization, you have to call a required method `.setCommandLocation(Package)`. This sets the location where all commands are stored. The easiest way to get the package is by calling `.class.getPackage()` from a sample command. For this example, we haven't created a command yet but that will come in the following tutorial. It is suggested you make a separate package for this. This is what it should look like:
+With BukkitLib, all commands are loaded as separate classes and instantiated per execution using an instance of _CommandHandler_. _CommandHandler_ has a few handy methods which allow tweaking of certain settings, we'll get to those in a second. After initialization, you have to call a required method `.setCommandLocation(Package)`. This sets the location where all commands are stored. The easiest way to obtain the package with some trickery is by calling `.class.getPackage()` from a sample command. For this example, we haven't created a command yet but that will come in the following tutorial. It is suggested you make a separate package for this. This is what it should look like:
 
 ```java
 package net.pravian.bukkitlibtest.tut;
