@@ -35,6 +35,7 @@ public class Command_test extends BukkitCommand<BukkitLibTest> {
 
         if (isConsole()) {
             msg(player, ChatColor.DARK_PURPLE + "The console thinks you are awesome!");
+            msg(player, "You really should be proud of yourself!", ChatColor.GOLD); // Alternative notation
             msg("Told " + player.getName() + " what he means to you"); // Default color: ChatColor.GRAY
         } else {
             
