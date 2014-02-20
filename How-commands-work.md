@@ -26,7 +26,7 @@ public class Command_test extends BukkitCommand<BukkitLibTest> {
             return showUsage(); // Quick return syntax: Works with some methods for ease of use
         }
 
-        final Player player = getPlayer(args[0]);
+        final Player player = getPlayer(args[0]); // getPlayer checks online players by partial case insensitive and display name.
 
         if (player == null) {
             msg("Player not found!");
