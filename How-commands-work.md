@@ -57,3 +57,5 @@ public class Command_test extends BukkitCommand<BukkitLibTest> {
 ```
 
 Note that by use of the parameter BukkitCommand has, we can automatically cast to the correct plugin type. This is extremely handy when your plugin class holds a few helper methods or fields which commands need to use. By default, the command defaults to a type of `Plugin`.
+
+Previous: [[Setting up the CommandHandler]], Next: [[Permissions with PermissionsHolder]]
