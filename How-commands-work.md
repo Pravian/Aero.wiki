@@ -9,7 +9,7 @@ The class has one special annotation as a prefix to the class header: **CommandP
 public class Command_test extends BukkitCommand<BukkitLibTest> {
 ```
 
-The annotation has two optional parameters: source and permission. The source dictates from which sender this command may be executed as. There are three possible values: `SourceType.ANY` (**default**), `SourceType.CONSOLE` and `SourceType.PLAYER`. If a sender may not use a command, the appropriate message is returned as specified in the command handler. The permission value is also optional and defines the permission that the sender must have to execute the command. Note that the console has every permission. Very much like the source type, the appropriate permission message is returned if the sender does not have the required permission. You also have the option to store permission using `PermissionHolder`, more on that later.
+The annotation has two optional parameters: source and permission. The source dictates from which sender this command may be executed as. There are three possible values: `SourceType.ANY` (**default**), `SourceType.CONSOLE` and `SourceType.PLAYER`. If a sender may not use a command, the appropriate message is returned as specified in the command handler. The permission value is also optional and defines the permission that the sender must have to execute the command. Note that the console has every permission. Very much like the source type, the appropriate permission message is returned if the sender does not have the required permission. You also have the option to store permission using `PermissionHolder`. More on that later.
 
 BukkitLib provides various helper methods and fields which you can make use of in your command. Below is an example class demonstrating the key features.
 
@@ -54,3 +54,5 @@ public class Command_test extends BukkitCommand<BukkitLibTest> {
     }
 }
 ```
+
+Note that by use of the parameter BukkitCommand has, we can automatically cast to the correct plugin type. This is extremely handy when your plugin class holds a few helper methods or fields which commands need to use. By default, the command defaults to a type of `Plugin`.
