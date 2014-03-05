@@ -28,7 +28,7 @@
 * Fixed errors not showing when metrics failed
 * Fixed glitch with command permissions
 
-### 1.1
+## 1.1
 * Added BukkitPermissionHolder, deprecates BukkitPermissionHandler
 * Added internal metrics through BukkitLib.init()
 * Added BlockUtil
