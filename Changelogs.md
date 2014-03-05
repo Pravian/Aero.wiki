@@ -10,11 +10,13 @@
 * Added functionality: ChatUtils.colorize() now also validates '§'
 * Added StringUtils
 * Added getUnix(), getUnixDate(Date) and getPlayerOnlineTime()
-* Added PlayerData as a base for storing player-specific data.
+* Added getNames() to PlayerLobby.
 * Removed all terrain generators
 * Removed BukkitPermissionHandler
+* Fixed serialization error in SerializableBlock
 * Refractored DateUtils to TimeUtils
-* Project cleanup
+* Cleaned up PlayerLobby and BukkitSign.
+* Cleaned up project files.
 
 ## 1.2
 * Added setWeather in WorldUtils
