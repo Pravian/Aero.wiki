@@ -18,7 +18,7 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Logging with BukkitLogger]]
  * [[Config Handling]]
  * [Handling Commands](https://github.com/Pravian/BukkitLib/wiki/Setting-up-the-CommandHandler)
-   * [[Setting up the CommandHandler]]
+    * [[Setting up the CommandHandler]]
     * [[How commands work]]
     * [[Permissions with PermissionHolder]]
  * [[Sync and Async Tasks]]
