@@ -11,7 +11,6 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
 
 * [[Home]]
 * [[About]]
-* [[Changelogs]]
 * [Tutorial](https://github.com/Pravian/BukkitLib/wiki/Getting-Started)
  * [[Getting Started]]
  * [[Extending BukkitPlugin]]
@@ -27,4 +26,5 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
 * Example project: [Soiler](https://github.com/Pravian/Soiler) - Automatic planting since 1999
 * Example project: [ForceTime](https://github.com/Pravian/ForceTime) - Force the time and weather, permanently!
 * BukkitDev Page (Not here yet!)
+* [[Changelogs]]
 * [[Credits]]
