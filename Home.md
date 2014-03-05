@@ -20,7 +20,7 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [Handling Commands](https://github.com/Pravian/BukkitLib/wiki/Setting-up-the-CommandHandler)
    * [[Setting up the CommandHandler]]
     * [[How commands work]]
-     * [[Permissions with PermissionHolder]]
+    * [[Permissions with PermissionHolder]]
  * [[Sync and Async Tasks]]
  * [[Serializable Objects]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
