@@ -7,17 +7,19 @@ All of the implementations in BukkitLib are optional to use. Integrating BukkitL
 ## What BukkitLib does
 BukkitLib has lots of features, notably:
 * Config Management
-* Command Handling
+* Super easy Command Handling
  * Easy Permission Storage
  * Various helper methods
+ * Permission storage
+ * Global permission for all commands.
 * Logging and Debugging
-* Thread Concurrency through sync and async tasks
 * Config-friendly Serializable Objects
  * Block (Location, Material and Damage ID)
  * BlockLocation
  * EntityLocation
  * Inventory
-* Utilities for various Bukkit Objects
+* Thread concurrency through sync and async tasks
+* Various utility classes such as
  * BlockUtils
  * ChatUtils
  * CommandUtils
@@ -25,7 +27,6 @@ BukkitLib has lots of features, notably:
  * FileUtils
  * InventoryUtils
  * IpUtils
- * ItemUtils
  * LocationUtils
  * LoggerUtils
  * PlayerUtils
@@ -34,9 +35,7 @@ BukkitLib has lots of features, notably:
  * ServerUtils
  * WorldUtils
 * Managing Signs
-* Chunk Generators
- * CleanRoom
- * VoidChunk
 * Includes Metrics for mcstats.org
+ * Includes Plotters for donut-style graphs.
 
 Previous: [[Home]]
