@@ -1,3 +1,5 @@
+**Note**: Metrics classes were separated for clarity.
+
 Metrics is provided by BukkitLib for ease of use. Usage is like you would expect:
 
 ```java
@@ -20,7 +22,7 @@ public class BukkitLibTest extends BukkitPlugin {
 
                 @Override
                 public int getValue() {
-                    return 5; // Could by a dynamic value.
+                    return 5; // Could be a dynamic value.
                 }
                 
             });
@@ -32,3 +34,5 @@ public class BukkitLibTest extends BukkitPlugin {
     }
 }
 ```
+
+There are however some helpful plotters which are covered in the next tutorial.
