@@ -21,10 +21,16 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
     * [[Setting up the CommandHandler]]
     * [[How commands work]]
     * [[Permissions with PermissionHolder]]
- * [[Concurrency]]
- * [[Serializable Objects]]
+ * [[Utility Classes]]
+ * [[Implementations]]
+    * [[BukkitLogger]]
+    * [[BukkitSign]]
+    * [[PlayerLobby]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
     * [[Custom Plotters]]
+ * [[Concurrency]]
+ * [[Proxy Classes]]
+ * [[Serializable Objects]]
 * Example project: [Soiler](https://github.com/Pravian/Soiler) - Automatic planting since 1999
 * Example project: [ForceTime](https://github.com/Pravian/ForceTime) - Force the time and weather, permanently!
 * BukkitDev Page (Not here yet!)
