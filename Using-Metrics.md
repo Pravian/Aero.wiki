@@ -36,3 +36,5 @@ public class BukkitLibTest extends BukkitPlugin {
 ```
 
 There are however some helpful plotters which are covered in the next tutorial.
+
+Previous: [[PlayerLobby]], Next: [[Custom Plotters]]
