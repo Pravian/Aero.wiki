@@ -1,4 +1,4 @@
-**Note**: Metrics classes were separated for clarity.
+**Note**: All the original classes for Metrics were refractored into seperate classes for code visibility.
 
 Metrics is provided by BukkitLib for ease of use. Usage is like you would expect:
 
