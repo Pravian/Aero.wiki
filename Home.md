@@ -25,7 +25,7 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Implementations]]
     * [[BukkitLogger]]
     * [[BukkitSign]]
-    * [[PlayerLobby]
+    * [[PlayerLobby]]
  * [[Using Metrics]] - [mcstats.org](http://mcstats.org)
     * [[Custom Plotters]]
  * [[Concurrency]]
