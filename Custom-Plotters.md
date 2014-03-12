@@ -10,7 +10,7 @@ try {
 
     example.addPlotter(new FixedPlotter("Revision", 5)); // Fixed value
 
-    // This can be used as an incremental counter much like the one Essentials uses.
+    // This can be used as an incremental module counter much like the one Essentials uses.
     if (antiSwear.isEnabled()) {
         example.addPlotter(new FixedPlotter("AntiSwear")); // Defaults to 1
     }
@@ -31,11 +31,14 @@ try {
         }
     });
 
-    // Combination of DonutPlotter and FixedPlotter
-    donutExample.addPlotter(new FixedDonutPlotter("MinorVersion", "MajorVersion", 4)); // Last value is optional and defaults to 1 like FixedPlotter.
+    // Combination of DonutPlotter and FixedPlotter.
+    // Last value is optional and defaults to 1 like FixedPlotter.
+    donutExample.addPlotter(new FixedDonutPlotter("MinorVersion", "MajorVersion", 4));
 
     metrics.start();
 } catch (IOException ex) {
     plugin.logger.warning("Failed to submit metrics");
 }
 ```
+
+Previous: [[Using Metrics]] ,Next: [[Concurrency]]
