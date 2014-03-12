@@ -4,9 +4,10 @@ Below are some examples of how plotters may be used in a plugin.
 
 ```java
 try {
-    final Metrics metrics = new Metrics(plugin);
 
+    final Metrics metrics = new Metrics(plugin);
     final Graph example = metrics.createGraph("Example");
+    final Graph donutExample = metrics.createGraph("Donut");
 
     example.addPlotter(new FixedPlotter("Revision", 5)); // Fixed value
 
@@ -14,8 +15,6 @@ try {
     if (antiSwear.isEnabled()) {
         example.addPlotter(new FixedPlotter("AntiSwear")); // Defaults to 1
     }
-
-    final Graph donutExample = metrics.createGraph("Version");
 
     donutExample.addPlotter(new DonutPlotter("Kills", "Sword") { // Parameters: Inner layer, Outter layer
         @Override
