@@ -1,6 +1,6 @@
 **Note**: Make sure you are [initializing BukkitLib](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#important-initializing-bukkitlib) before using it!
 
-**Note**:: Like all BukkitLib implementations, using this is completely optional and up to you.
+**Note**: Like all BukkitLib implementations, using this is completely optional and up to you.
 
 BukkitLogger is an extension to the default Logger instance you obtain from `plugin.getLogger()`. It features some handy methods for logging, broadcasting (raw logging) and debugging. To obtain a BukkitLogger instance, simply instantiate it like so: `BukkitLogger logger = new BukkitLogger(plugin);`. The parameter _plugin_ doesn't have to be an instance of BukkitPlugin. It can be any plugin, so you can log as different plugins as well.
 
