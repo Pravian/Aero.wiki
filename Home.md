@@ -31,7 +31,7 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
  * [[Concurrency]]
  * [[Proxy Classes]]
  * [[Serializable Objects]]
- * [[BukkitLib methods]]
+ * [[The BukkitLib class]]
 * Example project: [Soiler](https://github.com/Pravian/Soiler) - Automatic planting since 1999
 * Example project: [ForceTime](https://github.com/Pravian/ForceTime) - Force the time and weather, permanently!
 * BukkitDev Page (Not here yet!)
