@@ -80,3 +80,6 @@ players:
     level: 9000
 ```
 
+All general methods in `YamlConfig` support `PathContainer` and thus it can be freely used anytime you want to set or get variables in a config. Using it, however, is completely up to you.
+
+Previous: [[Config Handling]], Next: [[Handling Commands]]
