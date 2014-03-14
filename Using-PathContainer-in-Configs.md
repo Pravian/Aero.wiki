@@ -70,7 +70,6 @@ public class BukkitLibTest extends BukkitPlugin {
         config.save();
 
     }
-    ...
 }
 ```
 
