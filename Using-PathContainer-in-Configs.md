@@ -64,10 +64,13 @@ public class BukkitLibTest extends BukkitPlugin {
 
         config.load(); // Loads the config for use
 
-        int notchAwesomenessLevel = config.getInt(MyConfigPaths.MY_CONFIG_PATH); // Gets an
+        // Gets an int from the config.
+        int notchAwesomenessLevel = config.getInt(MyConfigPaths.MY_CONFIG_PATH);
 
+        // Stores an int to the config.
         config.set(MyConfigPaths.MY_CONFIG_PATH, notchAwesomenessLevel + 1);
 
+        // Saves the config as before.
         config.save();
 
     }
@@ -77,6 +80,8 @@ public class BukkitLibTest extends BukkitPlugin {
 
 `config.yml`
 ```yml
-
+players:
+  notch:
+    level: 9000
 ```
 
