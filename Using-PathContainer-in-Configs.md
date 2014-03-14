@@ -36,31 +36,27 @@ public enum MyConfigPaths implements PathContainer {
 package net.pravian.bukkitlibtest;
 
 import net.pravian.bukkitlib.BukkitLib;
-import net.pravian.bukkitlib.command.BukkitCommandHandler;
 import net.pravian.bukkitlib.config.YamlConfig;
-import net.pravian.bukkitlib.implementation.BukkitLogger;
-import net.pravian.bukkitlib.implementation.BukkitPlugin;
-import net.pravian.bukkitlibtest.command.Command_test;
-import org.bukkit.command.Command;
-import org.bukkit.command.CommandSender;
+...
 
 public class BukkitLibTest extends BukkitPlugin {
 
     public BukkitLibTest plugin;
     public BukkitLogger logger;
     public YamlConfig config;
+    ...
 
     @Override
     public void onLoad() {
         this.plugin = this;
         this.logger = new BukkitLogger(plugin);
         this.config = new YamlConfig(plugin, "config.yml");
+        ...
     }
 
     @Override
     public void onEnable() {
         BukkitLib.init(plugin);
-
 
         config.load(); // Loads the config for use
 
