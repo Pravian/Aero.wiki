@@ -1,3 +1,5 @@
+**Note**: All of BukkitLib's command classes are stored in **net.pravian.bukkitlib.command**.
+
 One of BukkitLib's core features is Command-Handling. Hence, the features BukkitLib commands have are extensive and thus we've made it incredibly easy to make complicated commands with relatively few lines of code.
 
 When a command is being handled by the CommandHandler instance, it attempts to load it's corresponding class in the package the command handler was set up with. After which, it creates an instance of the class and casts it to **BukkitCommand**. Hence, all commands should extend BukkitCommand and its only abstract method: `public boolean run(CommandSender commandSender, Command command, String commandLabel, String[] args)`.
