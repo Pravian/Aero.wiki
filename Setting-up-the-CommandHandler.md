@@ -2,7 +2,7 @@
 
 **Note**: When handling commands with BukkitLib, registering commands in _plugin.yml_ is still required.
 
-Handling commands in plugins isn't usually a developer's favorite task as it is a redundant and lengthy task. Especially in larger projects, organizing commands is a pain. Often, a design solution won't work due to certain requirements it doesn't provide. Most agree that for an optimal solution, commands would have to be spread across several classes, one per class is usually optimal, but the structure and organizing is usually stressful.
+Handling commands in plugins isn't usually a developer's favorite task as it is a redundant and lengthy. Especially in larger projects, organizing commands is a pain. Often, a design solution won't work due to certain requirements it doesn't provide. Most agree that for an optimal solution, commands would have to be spread across several classes, one per class is usually optimal, but the structure and organizing is usually stressful.
 
 BukkitLib provides a full featured suite for handling commands. Over the next tutorials in this section, I'll show you every aspect that comes in to play when handling commands with BukkitLib. Stay tuned for more awesomeness. ;)
 
