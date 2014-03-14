@@ -17,7 +17,8 @@ import net.pravian.bukkitlib.config.PathContainer;
 
 public enum MyConfigPaths implements PathContainer {
 
-    MY_CONFIG_PATH("players.notch.level");
+    MY_CONFIG_PATH("players.notch.level"),
+    MY_OTHER_CONFIG_PATH("blabla.bla");
     private final String path;
 
     private MyConfigPaths(String path) {
@@ -30,7 +31,7 @@ public enum MyConfigPaths implements PathContainer {
 }
 ```
 
-MyPlugin.java
+`BukkitLibTest.java`
 ```java
 package net.pravian.bukkitlibtest;
 
@@ -48,51 +49,34 @@ public class BukkitLibTest extends BukkitPlugin {
     public BukkitLibTest plugin;
     public BukkitLogger logger;
     public YamlConfig config;
-    public BukkitCommandHandler handler;
 
     @Override
     public void onLoad() {
         this.plugin = this;
         this.logger = new BukkitLogger(plugin);
         this.config = new YamlConfig(plugin, "config.yml");
-        this.handler = new BukkitCommandHandler(plugin);
     }
 
     @Override
     public void onEnable() {
-
-        // Disables metrics in the given plugin.
-        // Note that this disables all metrics functionality in BukkitLib.
-        // Not reccomended.
-        BukkitLib.explicitDisableMetrics(plugin);
-
-        // Initializes Bukkitlib. You should be familiar with this one.
         BukkitLib.init(plugin);
 
 
-        config.load();
+        config.load(); // Loads the config for use
 
-        int notchAwesomenessLevel = config.getInt(MyConfigPaths.MY_CONFIG_PATH);
+        int notchAwesomenessLevel = config.getInt(MyConfigPaths.MY_CONFIG_PATH); // Gets an
 
         config.set(MyConfigPaths.MY_CONFIG_PATH, notchAwesomenessLevel + 1);
 
         config.save();
 
-        handler.setCommandLocation(Command_test.class.getPackage());
-
-        logger.info(plugin.getName() + " v" + plugin.getVersion() + " is enabled");
-
     }
-
-    @Override
-    public void onDisable() {
-        logger.info(plugin.getName() + " is disabled");
-    }
-
-    @Override
-    public boolean onCommand(CommandSender sender, Command cmd, String commandLabel, String[] args) {
-        return handler.handleCommand(sender, cmd, commandLabel, args);
-    }
+    ...
 }
+```
+
+`config.yml`
+```yml
+
 ```
 
