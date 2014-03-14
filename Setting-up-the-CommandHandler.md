@@ -116,4 +116,4 @@ public class BukkitLibTest extends BukkitPlugin {
 ```
 
 
-Previous: [[Config Handling]], Next: [[How commands work]]
+Previous: [[Using PathContainer in Configs]], Next: [[How commands work]]
