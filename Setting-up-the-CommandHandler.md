@@ -33,7 +33,7 @@ public class BukkitLibTest extends BukkitPlugin {
     public void onEnable() {
         BukkitLib.init(plugin);
         
-        handler.setCommandLocation(Command_test.class.getPackage); // Set the location of the commands.
+        handler.setCommandLocation(Command_test.class.getPackage()); // Set the location of the commands.
     }
 
     @Override
