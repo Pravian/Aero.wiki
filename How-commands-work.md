@@ -37,10 +37,17 @@ public class Command_test extends BukkitCommand<BukkitLibTest> {
             return true;
         }
 
-        if (isConsole()) {
+        if (isConsole()) { // Validates if the command sender is the console.
+            
+            // Messages a specific player
             msg(player, ChatColor.DARK_PURPLE + "The console thinks you are awesome!");
-            msg(player, "You really should be proud of yourself!", ChatColor.GOLD); // Alternative notation
-            msg("Told " + player.getName() + " what he means to you"); // Default color: ChatColor.GRAY
+
+            // Alternative notation for ChatColors
+            msg(player, "You really should be proud of yourself!", ChatColor.GOLD);
+
+            // Messages the command sender, defaults to ChatColor.GRAY
+            msg("Told " + player.getName() + " what he means to you");
+            
         } else {
             
             if (player.hasPermission("test.cannotbeawesome")) { // Some players can not be hugged
@@ -48,6 +55,7 @@ public class Command_test extends BukkitCommand<BukkitLibTest> {
             }
             
             msg(player, ChatColor.DARK_PURPLE + commandSender.getName() + " thinks you are awesome!");
+
             msg("Told " + player.getName() + " what he means to you");
         }
         
