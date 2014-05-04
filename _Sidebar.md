@@ -20,8 +20,7 @@
  * [[Proxy Classes]]
  * [[Serializable Objects]]
  * [[The BukkitLib class]]
-* Example project: [Soiler](https://github.com/Pravian/Soiler)
-* Example project: [ForceTime](https://github.com/Pravian/ForceTime)
+* [[Example projects]]
 * BukkitDev Page (Not here yet!)
 * [[Changelogs]]
 * [[Credits]]
