@@ -7,3 +7,5 @@ Below is a list of example projects that utilize BukkitLib. You can browse the s
 ###### Unofficial project examples
 * [TranxCraft](https://github.com/TranxCraft/TranxCraft)
 * [MoreEssentials](https://github.com/WickedGamingUK/MoreEssentials)
+
+Do you want your project listed here? Send a pull request. :)
