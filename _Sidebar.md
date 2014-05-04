@@ -1,3 +1,5 @@
+* [[Home]]
+* [[About]]
 * [Tutorial](https://github.com/Pravian/BukkitLib/wiki/Getting-Started)
  * [[Getting Started]]
  * [[Extending BukkitPlugin]]
