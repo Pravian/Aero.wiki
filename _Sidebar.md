@@ -20,3 +20,8 @@
  * [[Proxy Classes]]
  * [[Serializable Objects]]
  * [[The BukkitLib class]]
+* Example project: [Soiler](https://github.com/Pravian/Soiler) - Automatic planting since 1999
+* Example project: [ForceTime](https://github.com/Pravian/ForceTime) - Force the time and weather, permanently!
+* BukkitDev Page (Not here yet!)
+* [[Changelogs]]
+* [[Credits]]
