@@ -1,8 +1,10 @@
-## IMPORTANT: Initializing BukkitLib
+***
+### IMPORTANT: Initializing BukkitLib
 Before any other calls to BukkitLib classes and methods, you should first initialize BukkitLib. This is incredibly easy to do but should _always_ be done.
 
 In your main plugin class. Navigate to your ```onEnable()``` method. Anywhere you like, add ```BukkitLib.init(this)```. This sets BukkitLib up to use and starts the internal metrics.
 
+*** 
 
 **Note**: Make sure you are [initializing BukkitLib](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#important-initializing-bukkitlib) before using it!
 
