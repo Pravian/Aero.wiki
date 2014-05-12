@@ -35,7 +35,7 @@ BukkitLib has lots of features, notably:
  * ServerUtils
  * WorldUtils
 * Managing Signs
-* Includes Metrics for mcstats.org
- * Includes Plotters for donut-style graphs.
+* Included Metrics for mcstats.org
+ * Included Plotters for donut-style graphs.
 
 Previous: [[Home]]
