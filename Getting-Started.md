@@ -2,24 +2,15 @@
 BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guides for the two most common setups.
 
 ### Compiling with Maven (Maven project)
-Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. Add in the dependency for BukkitLib like this.
+Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. BukkitLib is included in the [Central Repository](http://central.sonatype.org/) so you don't need to add in a custom repository. So you've got that going for you, which is nice.
 
 ```xml
-<repositories>
-    ...
-    <repository>
-         <id>pravian-repo</id>
-         <url>http://projects.pravian.net/repo</url>
-    </repository>
-    ...
-</repositories>
-
 <dependencies>
     ...
     <dependency>
         <groupId>net.pravian</groupId>
         <artifactId>BukkitLib</artifactId>
-        <version>1.1</version>
+        <version>1.3</version>
         <scope>compile</scope>
     </dependency>
     ...    
