@@ -38,4 +38,4 @@ BukkitLib has lots of features, notably:
 * Included Metrics for mcstats.org
  * Included Plotters for donut-style graphs.
 
-Previous: [[Home]]
+Previous: [[Home]], Next: [[Getting Started]]
