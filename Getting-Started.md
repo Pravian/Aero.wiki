@@ -17,7 +17,7 @@ Create a Maven project if you don't have one already, and open up the project **
 </dependencies>
 ```
 
-Now that the dependency is set up, we have to ensure BukkitLib gets added to the classpath so it is available at runtime. The easiest way to achieve this is using the **maven-shade** plugin. Add in the plugin like such.
+Now that the dependency is set up, we have to ensure BukkitLib gets added to the classpath so it is available at runtime. The easiest way to achieve this is using the **maven-shade** plugin. Add in the plugin like this.
 
 ```xml
 <plugins>
