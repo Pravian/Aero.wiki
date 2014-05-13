@@ -7,4 +7,6 @@ BukkitLib is a utility library for Bukkit. It was made to make development of a 
 [Read more](https://github.com/Pravian/BukkitLib/wiki/About)
 
 ***
-[[Home]]
+
+###### [Latest Stable Release](https://github.com/Pravian/BukkitLib/releases/)
+###### [Latest Development Build](https://drone.io/github.com/Pravian/BukkitLib/files)
