@@ -1,6 +1,12 @@
 ## Setting up the workspace
 BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guides for the two most common setups.
 
+### Index
+* Compiling With Maven
+* Compiling with Ant (NetBeans)
+* Online JavaDocs
+* Adding BukkitLib as a dependency
+
 ### Compiling with Maven (Maven project)
 Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. BukkitLib is included in the [Central Repository](http://central.sonatype.org/) so you don't need to add in a custom repository. So you've got that going for you, which is nice.
 
