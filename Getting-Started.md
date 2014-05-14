@@ -97,6 +97,9 @@ Now, BukkitLib should be copied to the classpath. But before we can start hackin
 #### Adding BukkitLib as a dependency
 Firstly, download the latest version of BukkitLib [here](https://github.com/Pravian/BukkitLib/wiki). Now, start up NetBeans and open your project. From the top menu click on **File** and from the submenu, select **Project Properties**. From the properties window which will appear, navigate to **Libraries**. Click on **Add Library**. From here, you can create a new library for BukkitLib. Make sure the name of the library starts with **BukkitLib** (For example: _BukkitLib-1.3.jar_) so that it will be added to the classpath at compile time. It is suggested that you also add the BukkitLib Javadoc to the library under the **Javadoc** tab. You can also use the remote Javadoc URL: `http://bukkitlib.pravian.net`.
 
+## Compiling with Eclipse
+Currently, Compiling with Eclipse is not supported. This is because bundling jar files in Eclipse is hard to do. Eclipse _does_ support Maven, so you could use that instead.
+
 ## Javadocs
 BukkitLib has three ways to attach Javadocs to a project. The first being through Maven. The second being a direct download through [BukkitLib's Releases](https://github.com/Pravian/BukkitLib/releases). Finally, online JavaDocs are available [here](http://bukkitlib.pravian.net).
 
