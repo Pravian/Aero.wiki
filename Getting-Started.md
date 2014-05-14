@@ -3,7 +3,7 @@ BukkitLib has to be added to the classpath at compile-time for it to function. A
 
 ### Index
 * Compiling With Maven
-* Compiling with Ant (NetBeans)
+* [Compiling with Ant (NetBeans)](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-apache-ant-netbeans-project)
 * Online JavaDocs
 * [Adding BukkitLib as a dependency](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-apache-ant-netbeans-project)
 
