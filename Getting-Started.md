@@ -1,7 +1,7 @@
 ## Setting up the workspace
 BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guides for the two most common setups.
 
-###### Index
+##### Index
 * [Compiling With Maven](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-maven)
 * [Compiling with Ant (NetBeans)](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-apache-ant-netbeans)
   * [Adding BukkitLib as a dependency](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#adding-bukkitlib-as-a-dependency)
