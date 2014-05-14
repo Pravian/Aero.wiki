@@ -4,38 +4,18 @@ BukkitLib is a robust opensource utility library for making Bukkit plugins. It c
 ## Why BukkitLib
 All of the implementations in BukkitLib are optional to use. Integrating BukkitLib in your existing plugin is therefore relatively easy and quick. Once implemented, BukkitLib helps keep code clean and organised by reducing the amount of classes and methods required by your project in order for it to function. Essentially, BukkitLib provides a clean and robust interface to work in so you can focus on the features that really matter.
 
-## What BukkitLib does
-BukkitLib has lots of features, notably:
-* Config Management
-* Super easy Command Handling
- * Easy Permission Storage
- * Various helper methods
- * Permission storage
- * Global permission for all commands.
-* Logging and Debugging
-* Config-friendly Serializable Objects
- * Block (Location, Material and Damage ID)
- * BlockLocation
- * EntityLocation
- * Inventory
-* Thread concurrency through sync and async tasks
-* Various utility classes such as
- * BlockUtils
- * ChatUtils
- * CommandUtils
- * DateUtils
- * FileUtils
- * InventoryUtils
- * IpUtils
- * LocationUtils
- * LoggerUtils
- * PlayerUtils
- * PluginUtils
- * SelectionUtils
- * ServerUtils
- * WorldUtils
-* Managing Signs
+## Core features
+* Clean and easy config management. It has never been so simple!
+* Extremely powerful command handling.
+  * Easy permission storage
+  * Handy helper methods
+* Logging and debugging tools
+* Config-friendly Serializable Objects (Location, Inventory, etc)
+* Thread concurrency through synchronous and asynchronous tasks
+* Over 15 utility classes
 * Included Metrics for mcstats.org
- * Included Plotters for donut-style graphs.
-
-Previous: [[Home]], Next: [[Getting Started]]
+  * Easy API for Donut Graphs
+* Fully documented Javadocs available for download and online
+* Tutorials (Learn by example) and example projects on the wiki
+* Listed in the Maven Central Repository
+* Opensource: Released under the Apache License v2
