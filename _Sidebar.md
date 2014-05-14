@@ -22,6 +22,6 @@
  * [[The BukkitLib class]]
 * [[Example projects]]
 * [Online Javadocs](http://bukkitlib.pravian.net/)
-* BukkitDev Page (Not here yet!)
+* [BukkitDev Page](http://dev.bukkit.org/bukkit-plugins/bukkitlib/)
 * [[Changelogs]]
 * [[Credits]]
