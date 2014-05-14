@@ -8,7 +8,7 @@ BukkitLib has to be added to the classpath at compile-time for it to function. A
 * [Javadocs](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#javadocs)
 
 ## Compiling with Maven
-Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. BukkitLib is included in the [Central Repository](http://central.sonatype.org/) so you don't need to add in a custom repository. So you've got that going for you, which is nice.
+Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. BukkitLib is included in the [Central Repository](http://central.sonatype.org/) so you don't need to add in a custom repository. Also, Javadocs and source available through the repository. So you've got that going for you, which is nice.
 
 ```xml
 <dependencies>
