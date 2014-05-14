@@ -2,10 +2,10 @@
 BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guides for the two most common setups.
 
 ### Index
-* Compiling With Maven
-* [Compiling with Ant (NetBeans)](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-apache-ant-netbeans-project)
-  * Adding BukkitLib as a dependency
-  * Online JavaDocs
+* [Compiling With Maven](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-maven)
+* [Compiling with Ant (NetBeans)](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-apache-ant-netbeans)
+  * [Adding BukkitLib as a dependency](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#adding-bukkitlib-as-a-dependency)
+* [Javadocs](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#javadocs)
 
 ## Compiling with Maven
 Create a Maven project if you don't have one already, and open up the project **pom.xml** file (either through an IDE or with your favorite editor. BukkitLib is included in the [Central Repository](http://central.sonatype.org/) so you don't need to add in a custom repository. So you've got that going for you, which is nice.
