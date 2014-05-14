@@ -5,6 +5,7 @@ BukkitLib has to be added to the classpath at compile-time for it to function. A
 * [Compiling With Maven](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-maven)
 * [Compiling with Ant (NetBeans)](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-apache-ant-netbeans)
   * [Adding BukkitLib as a dependency](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#adding-bukkitlib-as-a-dependency)
+* [Eclipse]
 * [Javadocs](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#javadocs)
 
 ## Compiling with Maven
