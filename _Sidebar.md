@@ -21,6 +21,7 @@
  * [[Serializable Objects]]
  * [[The BukkitLib class]]
 * [[Example projects]]
+* [Online Javadocs](http://bukkitlib.pravian.net/)
 * BukkitDev Page (Not here yet!)
 * [[Changelogs]]
 * [[Credits]]
