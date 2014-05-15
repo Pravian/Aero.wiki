@@ -1,3 +1,5 @@
+BukkitLib is not affiliated with Bukkit or Mojang in any way. All rights belong to their respective owners
+
 <p xmlns:dct="http://purl.org/dc/terms/">
 <a rel="license" href="http://creativecommons.org/publicdomain/mark/1.0/">
 <img src="http://i.creativecommons.org/p/mark/1.0/88x31.png"
