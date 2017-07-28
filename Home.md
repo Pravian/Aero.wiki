@@ -1,12 +1,11 @@
-# BukkitLib
-_BukkitLib_, a commons library for Bukkit!
+# Aero
+_Aero_, plugin awesomeness in a can!
 
-### BukkitLib?
-BukkitLib is a utility library for Bukkit. It was made to make development of a plugin as easy as possible. Providing a large range of utilities and implementations, BukkitLib allows developers to focus on the features of their plugin whilst keeping code redundancy low.
+### Aero?
+Aero is a utility library for Bukkit/Spigot based plugins. It was made to make development of a plugin as easy as possible. Providing a large range of utilities and implementations, Aero allows developers to focus on the features of their plugin whilst keeping code redundancy low.
 
-[Read more](https://github.com/Pravian/BukkitLib/wiki/About)
+[Read more](About)
 
 ***
 
 ###### [Latest Stable Release](https://github.com/Pravian/BukkitLib/releases/)
-###### [Latest Development Build](https://drone.io/github.com/Pravian/BukkitLib/files)
