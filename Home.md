@@ -6,8 +6,6 @@ Aero is a utility library for Bukkit/Spigot based plugins. It was made to make d
 
 [Read more](About)
 
-***
-
 ### Downloads
 
 ###### [Latest Stable Release](https://github.com/Pravian/BukkitLib/releases/)
