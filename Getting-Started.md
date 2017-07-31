@@ -1,5 +1,7 @@
+TODO: The following information is out of date. Aero no longer needs to be added to the classpath.
+
 ## Setting up the workspace
-BukkitLib has to be added to the classpath at compile-time for it to function. Adding in BukkitLib classes varies per setup. Below are how-to guides for the two most common setups.
+Aero has to be added to the classpath at compile-time for it to function. Adding in Aero classes varies per setup. Below are how-to guides for the two most common setups.
 
 ##### Index
 * [Compiling With Maven](https://github.com/Pravian/BukkitLib/wiki/Getting-Started#compiling-with-maven)
